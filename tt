@@ -1,0 +1,14 @@
+SELECT DISTINCT column1, column2, ...
+FROM table_name;
+SELECT Country FROM Customers;
+SELECT DISTINCT Country FROM Customers;
+SELECT COUNT(DISTINCT Country) FROM Customers;
+SELECT COUNT(column_name)
+FROM table_name
+WHERE condition;
+SELECT AVG(column_name)
+FROM table_name
+WHERE condition;
+SELECT SUM(column_name)
+FROM table_name
+WHERE condition;
